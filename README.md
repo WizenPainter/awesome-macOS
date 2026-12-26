@@ -158,6 +158,7 @@
 - [Airmail](http://airmailapp.com/) - Lightning fast email client designed for El Capitan.
 - [MailMate](https://freron.com/) - Advanced IMAP email client, featuring extensive keyboard control and Markdown support.
 - [Mailplane](https://mailplaneapp.com/) - A tightly integreted client for Google Mail, Inbox, Calender, and Contacts.
+- [Ugot](https://ugotmai.co) - Keyboard-driven email client written in Rust, with one inbox for Gmail, Outlook, iCloud and IMAP accounts. [![Open-Source Software][OSS Icon]](https://github.com/WizenPainter/ugot) ![Freeware][Freeware Icon]
 
 
 ### Finder
